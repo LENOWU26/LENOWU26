@@ -17,3 +17,4 @@
 - 2026-11-25 · sketch the next tool
 - 2026-11-26 · tidy the wallet list
 - 2026-11-27 · cache the pair list
+- 2026-11-28 · tidy the wallet list
