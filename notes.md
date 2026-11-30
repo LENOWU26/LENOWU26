@@ -19,3 +19,4 @@
 - 2026-11-27 · cache the pair list
 - 2026-11-28 · tidy the wallet list
 - 2026-11-29 · small fixes
+- 2026-11-30 · api returned 429, added backoff
